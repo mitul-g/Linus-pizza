@@ -38,16 +38,51 @@
 		}
 
 		const plate = $('[data-hero-plate]');
+		const hero = $('.lp-hero');
 		if (plate) {
-			animate(plate, { opacity: [0, 1], scale: [0.86, 1], rotate: [-25, 0] }, { duration: 1.1, ease: easeOut });
-			const hero = plate.closest('.hero');
+			// Pizza drops in and spins into place with a soft spring.
+			animate(plate, { opacity: [0, 1], scale: [0.72, 1], rotate: [-40, 0] }, { type: 'spring', stiffness: 90, damping: 16, mass: 1.1 });
 			if (scroll && hero) {
-				scroll(animate(plate, { rotate: [0, 28], y: [0, 40] }, { ease: 'linear' }), { target: hero, offset: ['start start', 'end start'] });
+				scroll(animate(plate, { y: [0, 90], rotate: [0, 30] }, { ease: 'linear' }), { target: hero, offset: ['start start', 'end start'] });
 			}
 		}
 
+		const quote = $('[data-hero-quote]');
+		if (quote) {
+			animate(quote, { opacity: [0, 1], y: [-18, 0] }, { delay: 0.35, duration: 0.6, ease: easeOut });
+			const stars = $$('.lp-hero__stars .icon', quote);
+			if (stars.length) animate(stars, { scale: [0, 1], rotate: [-60, 0] }, { delay: stagger(0.06, { startDelay: 0.55 }), type: 'spring', stiffness: 420, damping: 14 });
+		}
+
+		const photo = $('[data-hero-photo]');
+		if (photo) {
+			animate(photo, { opacity: [0, 1], x: [70, 0], scale: [0.94, 1] }, { delay: 0.45, duration: 0.9, ease: easeOut });
+			if (scroll && hero) scroll(animate(photo, { y: [0, -50] }, { ease: 'linear' }), { target: hero, offset: ['start start', 'end start'] });
+		}
+
+		const proof = $('[data-hero-proof]');
+		if (proof) {
+			animate(proof, { opacity: [0, 1], y: [20, 0] }, { delay: 0.7, duration: 0.6, ease: easeOut });
+			const avatars = $$('.lp-hero__avatars img', proof);
+			if (avatars.length) animate(avatars, { scale: [0, 1] }, { delay: stagger(0.07, { startDelay: 0.8 }), type: 'spring', stiffness: 380, damping: 16 });
+		}
+
 		const seal = $('[data-seal]');
-		if (seal) animate(seal, { scale: [0, 1] }, { delay: 0.7, type: 'spring', stiffness: 320, damping: 14 });
+		if (seal) animate(seal, { opacity: [0, 1], scale: [0, 1] }, { delay: 0.9, type: 'spring', stiffness: 320, damping: 14 });
+
+		// Headings and intros further down fade up as they scroll in. Only elements below the
+		// fold are tagged, so nothing that is already visible on load flickers.
+		const fold = window.innerHeight;
+		$$('main section:not(.lp-hero) :is(h2, .eyebrow, .lp-kicker, .section-head > p, .lp-section__lead)').forEach((el) => {
+			if (el.closest('[data-reveal], [data-stagger]')) return;
+			if (el.getBoundingClientRect().top < fold) return;
+			el.setAttribute('data-reveal', '');
+			el.style.opacity = '0';
+		});
+
+		// Scroll progress bar in the header.
+		const bar = $('[data-scroll-progress]');
+		if (bar && scroll) scroll(animate(bar, { scaleX: [0, 1] }, { ease: 'linear' }));
 
 		// Motion v11 passes the IntersectionObserverEntry, v12 the element: accept both.
 		const node = (x) => (x && x.target) || x;
@@ -70,7 +105,21 @@
 	 * ---------------------------------------------------------------- */
 	function initHeader() {
 		const header = $('[data-header]');
-		const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 8);
+		// At the very top the nav sits transparent over the hero (as in the reference); once the
+		// visitor scrolls it turns into the floating pill, which drops in with a spring.
+		let scrolled = null;
+		const onScroll = () => {
+			if (!header) return;
+			const now = window.scrollY > 40;
+			if (now === scrolled) return;
+			scrolled = now;
+			header.classList.toggle('is-scrolled', now);
+			const inner = $('.header__inner', header);
+			if (M && inner) {
+				if (now) M.animate(inner, { y: [-18, 0], scale: [0.98, 1] }, { type: 'spring', stiffness: 380, damping: 28 });
+				else M.animate(inner, { y: [6, 0] }, { duration: 0.3, ease: easeOut });
+			}
+		};
 		onScroll();
 		window.addEventListener('scroll', onScroll, { passive: true });
 

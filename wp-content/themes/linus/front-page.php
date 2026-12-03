@@ -28,10 +28,6 @@ $delivery = linus_delivery_from();
 				<span><?php linus_e( 'Curry &' ); ?></span>
 				<span class="is-accent"><?php linus_e( 'mehr' ); ?></span>
 			</h1>
-			<p class="lp-hand lp-hero__note" data-hero-item aria-hidden="true">
-				<span><?php echo esc_html( sprintf( linus_t( 'Lieferung %s' ), linus_price( $delivery['fee'] ) ) ); ?></span>
-				<svg class="lp-hand__arrow lp-hand__arrow--curl" viewBox="0 0 60 70" width="46" height="54" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 4c18 6 30 20 20 32-8 10-22 2-12-8 10-10 30 4 30 34"/><path d="M38 56l8 10 6-12"/></svg>
-			</p>
 			<p class="lp-hero__lead" data-hero-item><?php linus_e( 'Indische, italienische, mexikanische und internationale Küche. Frisch zubereitet, nachdem du bestellt hast, und im Warmhaltebehälter zu dir geliefert.' ); ?></p>
 			<div class="lp-hero__ctas" data-hero-item>
 				<a class="btn btn--primary btn--lg" href="#menu"><?php linus_e( 'Jetzt bestellen' ); ?> <?php echo linus_icon( 'arrow', 20 ); // phpcs:ignore ?></a>
@@ -40,17 +36,26 @@ $delivery = linus_delivery_from();
 			<p class="lp-hero__status status <?php echo $status['open'] ? 'status--open' : 'status--closed'; ?>" data-hero-item><span class="status__dot" aria-hidden="true"></span><?php echo esc_html( $status['label'] ); ?></p>
 		</div>
 
-		<div class="lp-hero__visual">
+		<div class="lp-hero__center">
+			<figure class="lp-hero__quote" data-hero-quote>
+				<?php if ( ! empty( $b['rating'] ) ) : ?>
+					<span class="lp-hero__stars" aria-label="<?php echo esc_attr( sprintf( linus_t( '%s von 5 Sternen' ), number_format_i18n( (float) $b['rating'], 1 ) ) ); ?>"><?php echo str_repeat( linus_icon( 'star', 16 ), 5 ); // phpcs:ignore ?></span>
+				<?php else : ?>
+					<span class="lp-hero__eyebrow"><?php echo linus_icon( 'flame', 16 ); // phpcs:ignore ?><?php linus_e( 'Hausgemacht in Leipzig' ); ?></span>
+				<?php endif; ?>
+				<blockquote><?php linus_e( '„Frisch gebacken, heiß geliefert, direkt an deine Tür.“' ); ?></blockquote>
+			</figure>
+
 			<div class="lp-hero__food" data-hero-plate>
-				<img src="<?php echo esc_url( linus_unsplash( $photos['hero'], 1000, 1000 ) ); ?>" alt="<?php echo esc_attr( linus_t( 'Heiße Pizza mit zerlaufendem Käse' ) ); ?>" width="1000" height="1000" fetchpriority="high">
+				<div class="lp-hero__spin">
+					<img src="<?php echo esc_url( linus_unsplash( $photos['hero_cutout'], 900, 900 ) ); ?>" alt="<?php echo esc_attr( linus_t( 'Frische Pizza mit Basilikum, von oben' ) ); ?>" width="900" height="900" fetchpriority="high">
+				</div>
 			</div>
 
-			<!-- Flying ingredients, like the reference: blurred basil, chili and tomato around the pizza. -->
 			<svg class="lp-fly lp-fly--basil1" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20C14 2 44-2 62 18 44 38 14 38 2 20z" fill="#3f9b3a"/><path d="M6 20h52" stroke="#2c7a2a" stroke-width="2"/></svg>
-			<svg class="lp-fly lp-fly--basil2" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20C14 2 44-2 62 18 44 38 14 38 2 20z" fill="#4fb047"/><path d="M6 20h52" stroke="#2c7a2a" stroke-width="2"/></svg>
 			<svg class="lp-fly lp-fly--chili" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 10c10 0 14 10 12 30-3 32-10 60-22 76-4-30 0-66 2-88 1-12 2-18 8-18z" fill="#d7261e"/><path d="M20 12c0-6 4-10 10-10" stroke="#3f8a2e" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
 			<svg class="lp-fly lp-fly--tomato" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#e2392d"/><circle cx="30" cy="30" r="21" fill="#f05a44"/><g fill="#ffd9a8"><ellipse cx="30" cy="17" rx="4" ry="6"/><ellipse cx="18" cy="36" rx="4" ry="6" transform="rotate(60 18 36)"/><ellipse cx="42" cy="36" rx="4" ry="6" transform="rotate(-60 42 36)"/></g></svg>
-			<svg class="lp-fly lp-fly--basil3" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20C14 2 44-2 62 18 44 38 14 38 2 20z" fill="#3f9b3a"/></svg>
+			<svg class="lp-hero__sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2c2 10 8 16 18 18-10 2-16 8-18 18-2-10-8-16-18-18C12 18 18 12 20 2z" fill="currentColor"/></svg>
 
 			<div class="lp-hero__offer lp-hand" data-seal>
 				<?php if ( $deal ) : ?>
@@ -62,10 +67,30 @@ $delivery = linus_delivery_from();
 					<strong><?php echo esc_html( linus_price( $delivery['min_order'] ) ); ?></strong>
 					<span class="lp-hero__offer-what"><?php linus_e( 'je nach Postleitzahl' ); ?></span>
 				<?php endif; ?>
-				<svg class="lp-hand__arrow lp-hand__arrow--down" viewBox="0 0 50 90" width="40" height="72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" aria-hidden="true"><path d="M30 4c-14 18-22 40-8 78"/><path d="M12 72l10 12 10-12" stroke-dasharray="0"/></svg>
 			</div>
 		</div>
+
+		<aside class="lp-hero__side" aria-label="<?php echo esc_attr( linus_t( 'Unsere Gäste' ) ); ?>">
+			<div class="lp-hero__photo" data-hero-photo>
+				<img src="<?php echo esc_url( linus_unsplash( $photos['hero_guest'], 420, 900 ) ); ?>" alt="<?php echo esc_attr( linus_t( 'Gast beißt in ein Stück Pizza' ) ); ?>" width="420" height="900" loading="eager">
+			</div>
+			<div class="lp-hero__proof" data-hero-proof>
+				<div class="lp-hero__avatars" aria-hidden="true">
+					<?php foreach ( array( 'pizza', 'indisch', 'american', 'desserts' ) as $slug ) : ?>
+						<img src="<?php echo esc_url( linus_unsplash( $photos['categories'][ $slug ], 96, 96 ) ); ?>" alt="" width="48" height="48" loading="eager">
+					<?php endforeach; ?>
+				</div>
+				<?php if ( ! empty( $b['rating'] ) && ! empty( $b['review_count'] ) ) : ?>
+					<p><strong><?php echo esc_html( sprintf( linus_t( '%s Google-Bewertungen' ), number_format_i18n( (int) $b['review_count'] ) ) ); ?></strong>
+					<span class="lp-hero__rating"><?php echo str_repeat( linus_icon( 'star', 14 ), 5 ); // phpcs:ignore ?> <?php echo esc_html( number_format_i18n( (float) $b['rating'], 1 ) ); ?></span></p>
+				<?php else : ?>
+					<p><strong><?php echo esc_html( sprintf( linus_t( '%s Gerichte' ), $dishes ? $dishes . '+' : '150+' ) ); ?></strong>
+					<span><?php linus_e( 'Pizza, Curry, Burger & mehr' ); ?></span></p>
+				<?php endif; ?>
+			</div>
+		</aside>
 	</div>
+	<a class="lp-hero__scroll" href="#about" aria-label="<?php echo esc_attr( linus_t( 'Weiter nach unten' ) ); ?>"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
 </section>
 
 <section class="lp-about" id="about" aria-labelledby="about-title">

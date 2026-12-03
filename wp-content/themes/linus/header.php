@@ -31,6 +31,7 @@ $count  = function_exists( 'WC' ) && WC()->cart ? WC()->cart->get_cart_contents_
 </div>
 
 <header class="header" data-header>
+	<div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
 	<div class="container header__inner">
 		<a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php echo esc_attr( $b['name'] . ' – ' . linus_t( 'Startseite' ) ); ?>">
 			<img class="logo__img" src="<?php echo esc_url( LINUS_URI . '/assets/img/logo.png' ); ?>" width="60" height="60" alt="">
@@ -56,6 +57,7 @@ $count  = function_exists( 'WC' ) && WC()->cart ? WC()->cart->get_cart_contents_
 			</a>
 			<button class="icon-btn cart-toggle" type="button" data-cart-open aria-controls="cart-drawer" aria-label="<?php echo esc_attr( linus_t( 'Warenkorb öffnen' ) ); ?>">
 				<?php echo linus_icon( 'bag', 22 ); // phpcs:ignore ?>
+				<span class="hdr-label"><?php linus_e( 'Warenkorb' ); ?></span>
 				<span class="cart-count" data-cart-count <?php echo $count ? '' : 'hidden'; ?>><?php echo (int) $count; ?></span>
 			</button>
 			<a class="btn btn--primary header__cta" href="<?php echo esc_url( home_url( '/#menu' ) ); ?>"><?php echo esc_html( linus_t( 'Jetzt bestellen' ) ); ?> <?php echo linus_icon( 'arrow', 18 ); // phpcs:ignore ?></a>

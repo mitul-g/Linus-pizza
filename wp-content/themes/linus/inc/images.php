@@ -21,6 +21,8 @@ function linus_photos() {
 		'linus_photos',
 		array(
 			'hero'       => '1542834369-f10ebf06d3e0',
+			'hero_cutout' => '1574071318508-1cdbab80d002', // top-down pizza, cropped round in the hero
+			'hero_guest' => '1691158440000-215d7326a258', // guest eating pizza (side card)
 			'restaurant' => '1517248135467-4c7edcad34c4',
 			'oven'       => '1579751626657-72bc17010498',
 			'promo'      => '1593560708920-61dd98c46a4e',

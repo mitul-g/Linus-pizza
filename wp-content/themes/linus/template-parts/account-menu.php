@@ -14,6 +14,7 @@ $account = wc_get_page_permalink( 'myaccount' );
 if ( ! is_user_logged_in() ) : ?>
 	<a class="icon-btn account-link" href="<?php echo esc_url( $account ); ?>" aria-label="<?php echo esc_attr( linus_t( 'Anmelden' ) ); ?>" title="<?php echo esc_attr( linus_t( 'Anmelden' ) ); ?>">
 		<?php echo linus_icon( 'user', 22 ); // phpcs:ignore ?>
+		<span class="hdr-label"><?php linus_e( 'Anmelden' ); ?></span>
 	</a>
 <?php else :
 	$user = wp_get_current_user();
