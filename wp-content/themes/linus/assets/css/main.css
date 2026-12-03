@@ -2123,56 +2123,45 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; }
 .lp-hero__stars .icon, .lp-hero__rating .icon { fill: currentColor; }
 .lp-hero__eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
 
+/* "Image in image" from the reference: each photo is cut into three stacked pills.
+   The same picture runs through all three rows, so it reads as one image with notched sides. */
+.lp-pills { position: relative; display: grid; grid-template-rows: repeat(3, 1fr); }
+.lp-pills__row { position: relative; display: block; overflow: hidden; border-radius: 999px; margin-block: -1px; }
+.lp-pills__row img {
+	position: absolute;
+	left: 0;
+	top: calc(var(--i) * -100%);
+	width: 100%;
+	height: 300%;
+	max-width: none;
+	object-fit: cover;
+	display: block;
+	transition: transform 700ms var(--ease-out);
+}
+.lp-pills:hover .lp-pills__row img { transform: scale(1.04); }
+
 .lp-hero__food {
 	position: relative;
 	inset: auto;
 	width: 100%;
-	max-width: 500px;
-	aspect-ratio: 1;
-	border-radius: 50%;
+	max-width: 430px;
+	aspect-ratio: 0.8;
+	border-radius: 0;
 	overflow: visible;
 	animation: none;
-	filter: drop-shadow(0 38px 46px rgba(0, 0, 0, 0.6));
+	filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.5));
 }
-.lp-hero__spin { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; animation: lp-turn 90s linear infinite; }
-.lp-hero__spin img { width: 100%; height: 100%; object-fit: cover; object-position: 52% 62%; transform: scale(1.34); display: block; }
-
-.lp-hero__center .lp-fly--basil1 { top: 16%; left: auto; right: 2%; }
-.lp-hero__center .lp-fly--chili { top: 30%; left: -2%; }
-.lp-hero__center .lp-fly--tomato { bottom: 6%; right: 10%; }
 .lp-hero__sparkle {
 	position: absolute;
-	left: 6%; bottom: 4%;
+	left: -9%; bottom: 6%;
 	width: 34px;
 	color: var(--accent);
 	animation: lp-twinkle 3.2s ease-in-out infinite;
 }
 @keyframes lp-twinkle { 50% { transform: scale(0.72) rotate(45deg); opacity: 0.7; } }
 
-.lp-hero__center .lp-hero__offer { top: auto; bottom: 2%; right: auto; left: -6%; transform: rotate(-8deg); }
-.lp-hero__center .lp-hero__offer strong { font-size: clamp(1.8rem, 3vw, 2.6rem); }
-
 .lp-hero__side { position: relative; z-index: 1; display: grid; gap: 22px; align-self: center; justify-items: start; }
-.lp-hero__photo {
-	width: 100%;
-	max-width: 210px;
-	aspect-ratio: 1 / 2.1;
-	overflow: hidden;
-	/* Scalloped capsule like the reference: three stacked circles joined by a narrower body. */
-	-webkit-mask:
-		radial-gradient(closest-side, #000 calc(100% - 1px), #0000) top / 100% 47.6% no-repeat,
-		radial-gradient(closest-side, #000 calc(100% - 1px), #0000) center / 100% 47.6% no-repeat,
-		radial-gradient(closest-side, #000 calc(100% - 1px), #0000) bottom / 100% 47.6% no-repeat,
-		linear-gradient(#000 0 0) center / 84% 76% no-repeat;
-	mask:
-		radial-gradient(closest-side, #000 calc(100% - 1px), #0000) top / 100% 47.6% no-repeat,
-		radial-gradient(closest-side, #000 calc(100% - 1px), #0000) center / 100% 47.6% no-repeat,
-		radial-gradient(closest-side, #000 calc(100% - 1px), #0000) bottom / 100% 47.6% no-repeat,
-		linear-gradient(#000 0 0) center / 84% 76% no-repeat;
-	background: var(--rose);
-}
-.lp-hero__photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 600ms var(--ease-out); }
-.lp-hero__photo:hover img { transform: scale(1.05); }
+.lp-hero__photo { width: 100%; max-width: 230px; aspect-ratio: 0.92; }
 
 .lp-hero__proof { display: grid; gap: 10px; }
 .lp-hero__avatars { display: flex; }
@@ -2200,12 +2189,13 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; }
 .lp-hero__scroll svg { animation: lp-nudge 1.8s ease-in-out infinite; }
 @keyframes lp-nudge { 50% { transform: translateY(4px); } }
 
-.js-motion [data-hero-quote], .js-motion [data-hero-photo], .js-motion [data-hero-proof], .js-motion [data-seal] { opacity: 0; }
+.js-motion [data-hero-quote], .js-motion [data-hero-photo], .js-motion [data-hero-proof] { opacity: 0; }
 
 @media (max-width: 1180px) {
 	.lp-hero__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
 	.lp-hero__side { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 8px; }
-	.lp-hero__photo { width: 110px; max-width: none; }
+	.lp-hero__photo { width: 200px; max-width: none; }
+	.lp-hero__food { max-width: 380px; }
 	.lp-hero__scroll { display: none; }
 }
 @media (max-width: 900px) {
@@ -2213,14 +2203,12 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; }
 	.lp-hero__copy { text-align: left; }
 	.lp-hero__center { order: 0; max-width: 420px; justify-self: center; width: 100%; }
 	.lp-hero__side { justify-content: flex-start; }
-	.lp-hero__center .lp-hero__offer { left: -2%; }
 }
 @media (max-width: 600px) {
 	.lp-hero__title { font-size: clamp(2.6rem, 13vw, 3.6rem); }
-	.lp-hero__center { max-width: 330px; }
-	.lp-hero__photo { width: 92px; }
-	.lp-hero__center .lp-hero__offer { left: -4%; bottom: -2%; }
-	.lp-hero__center .lp-hero__offer strong { font-size: 1.7rem; }
+	.lp-hero__center { max-width: 340px; }
+	.lp-hero__side { flex-direction: column; align-items: flex-start; }
+	.lp-hero__photo { width: 100%; max-width: 250px; }
 }
 
 /* ==========================================================================
@@ -2279,6 +2267,6 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; }
 @keyframes lp-pop-in { from { opacity: 0; transform: translateY(-6px) scale(0.9); } }
 
 @media (prefers-reduced-motion: reduce) {
-	.lp-hero__spin, .lp-hero__sparkle, .lp-hero__scroll svg, .header.is-scrolled .orders-link, .header.is-scrolled .header__cta { animation: none; }
+	.lp-hero__sparkle, .lp-hero__scroll svg, .header.is-scrolled .orders-link, .header.is-scrolled .header__cta { animation: none; }
 	.header__inner, .header .logo__img { transition: none; }
 }

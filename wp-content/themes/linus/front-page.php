@@ -46,33 +46,22 @@ $delivery = linus_delivery_from();
 				<blockquote><?php linus_e( '„Frisch gebacken, heiß geliefert, direkt an deine Tür.“' ); ?></blockquote>
 			</figure>
 
-			<div class="lp-hero__food" data-hero-plate>
-				<div class="lp-hero__spin">
-					<img src="<?php echo esc_url( linus_unsplash( $photos['hero_cutout'], 900, 900 ) ); ?>" alt="<?php echo esc_attr( linus_t( 'Frische Pizza mit Basilikum, von oben' ) ); ?>" width="900" height="900" fetchpriority="high">
-				</div>
+			<div class="lp-hero__food lp-pills" data-hero-plate role="img" aria-label="<?php echo esc_attr( linus_t( 'Pizzastück mit langgezogenem Käse' ) ); ?>">
+				<?php $src = linus_unsplash( $photos['hero_cutout'], 820, 1020 ); ?>
+				<?php for ( $i = 0; $i < 3; $i++ ) : ?>
+					<span class="lp-pills__row"><img src="<?php echo esc_url( $src ); ?>" alt="" width="820" height="1020" style="--i:<?php echo (int) $i; ?>" <?php echo 0 === $i ? 'fetchpriority="high"' : ''; ?>></span>
+				<?php endfor; ?>
 			</div>
 
-			<svg class="lp-fly lp-fly--basil1" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20C14 2 44-2 62 18 44 38 14 38 2 20z" fill="#3f9b3a"/><path d="M6 20h52" stroke="#2c7a2a" stroke-width="2"/></svg>
-			<svg class="lp-fly lp-fly--chili" viewBox="0 0 40 120" aria-hidden="true"><path d="M20 10c10 0 14 10 12 30-3 32-10 60-22 76-4-30 0-66 2-88 1-12 2-18 8-18z" fill="#d7261e"/><path d="M20 12c0-6 4-10 10-10" stroke="#3f8a2e" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
-			<svg class="lp-fly lp-fly--tomato" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#e2392d"/><circle cx="30" cy="30" r="21" fill="#f05a44"/><g fill="#ffd9a8"><ellipse cx="30" cy="17" rx="4" ry="6"/><ellipse cx="18" cy="36" rx="4" ry="6" transform="rotate(60 18 36)"/><ellipse cx="42" cy="36" rx="4" ry="6" transform="rotate(-60 42 36)"/></g></svg>
 			<svg class="lp-hero__sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2c2 10 8 16 18 18-10 2-16 8-18 18-2-10-8-16-18-18C12 18 18 12 20 2z" fill="currentColor"/></svg>
-
-			<div class="lp-hero__offer lp-hand" data-seal>
-				<?php if ( $deal ) : ?>
-					<span class="lp-hero__offer-top"><?php linus_e( 'Heute nur' ); ?></span>
-					<strong><?php echo esc_html( $deal[1] ); ?></strong>
-					<span class="lp-hero__offer-what"><?php echo esc_html( linus_t( $deal[0] ) ); ?></span>
-				<?php else : ?>
-					<span class="lp-hero__offer-top"><?php linus_e( 'Mindestbestellwert ab' ); ?></span>
-					<strong><?php echo esc_html( linus_price( $delivery['min_order'] ) ); ?></strong>
-					<span class="lp-hero__offer-what"><?php linus_e( 'je nach Postleitzahl' ); ?></span>
-				<?php endif; ?>
-			</div>
 		</div>
 
 		<aside class="lp-hero__side" aria-label="<?php echo esc_attr( linus_t( 'Unsere Gäste' ) ); ?>">
-			<div class="lp-hero__photo" data-hero-photo>
-				<img src="<?php echo esc_url( linus_unsplash( $photos['hero_guest'], 420, 900 ) ); ?>" alt="<?php echo esc_attr( linus_t( 'Gast beißt in ein Stück Pizza' ) ); ?>" width="420" height="900" loading="eager">
+			<div class="lp-hero__photo lp-pills" data-hero-photo role="img" aria-label="<?php echo esc_attr( linus_t( 'Gast beißt in ein Stück Pizza' ) ); ?>">
+				<?php $src = linus_unsplash( $photos['hero_guest'], 520, 560 ); ?>
+				<?php for ( $i = 0; $i < 3; $i++ ) : ?>
+					<span class="lp-pills__row"><img src="<?php echo esc_url( $src ); ?>" alt="" width="520" height="560" style="--i:<?php echo (int) $i; ?>"></span>
+				<?php endfor; ?>
 			</div>
 			<div class="lp-hero__proof" data-hero-proof>
 				<div class="lp-hero__avatars" aria-hidden="true">

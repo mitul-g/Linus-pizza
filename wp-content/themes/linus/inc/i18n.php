@@ -459,6 +459,7 @@ function linus_translations() {
 			'„Frisch gebacken, heiß geliefert, direkt an deine Tür.“' => '“Freshly baked, delivered hot, right to your door.”',
 			'Frische Pizza mit Basilikum, von oben' => 'Fresh pizza with basil, seen from above',
 			'Unsere Gäste' => 'Our guests',
+			'Pizzastück mit langgezogenem Käse' => 'Pizza slice with a long cheese pull',
 			'Gast beißt in ein Stück Pizza' => 'Guest biting into a slice of pizza',
 			'Pizza, Curry, Burger & mehr' => 'Pizza, curry, burgers & more',
 			'Weiter nach unten' => 'Scroll down',

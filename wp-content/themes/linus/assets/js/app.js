@@ -39,11 +39,16 @@
 
 		const plate = $('[data-hero-plate]');
 		const hero = $('.lp-hero');
+		// Pill stacks: the three bands of each photo slide in from alternating sides.
+		const pills = (stack, delay) => {
+			const rows = $$('.lp-pills__row', stack);
+			rows.forEach((row, i) => animate(row, { opacity: [0, 1], x: [i % 2 ? 60 : -60, 0] }, { delay: delay + i * 0.12, type: 'spring', stiffness: 140, damping: 18 }));
+		};
 		if (plate) {
-			// Pizza drops in and spins into place with a soft spring.
-			animate(plate, { opacity: [0, 1], scale: [0.72, 1], rotate: [-40, 0] }, { type: 'spring', stiffness: 90, damping: 16, mass: 1.1 });
+			animate(plate, { opacity: [0, 1] }, { duration: 0.01 });
+			pills(plate, 0.15);
 			if (scroll && hero) {
-				scroll(animate(plate, { y: [0, 90], rotate: [0, 30] }, { ease: 'linear' }), { target: hero, offset: ['start start', 'end start'] });
+				scroll(animate(plate, { y: [0, 70] }, { ease: 'linear' }), { target: hero, offset: ['start start', 'end start'] });
 			}
 		}
 
@@ -56,7 +61,8 @@
 
 		const photo = $('[data-hero-photo]');
 		if (photo) {
-			animate(photo, { opacity: [0, 1], x: [70, 0], scale: [0.94, 1] }, { delay: 0.45, duration: 0.9, ease: easeOut });
+			animate(photo, { opacity: [0, 1] }, { duration: 0.01 });
+			pills(photo, 0.45);
 			if (scroll && hero) scroll(animate(photo, { y: [0, -50] }, { ease: 'linear' }), { target: hero, offset: ['start start', 'end start'] });
 		}
 
