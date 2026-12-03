@@ -1,0 +1,12 @@
+/*
+Theme Name: Linus Pizza
+Theme URI: https://www.linus-pizza.de/
+Author: Linus Pizza Eck Leipzig
+Description: Dunkles, warmes Online-Bestell-Theme für Linus Pizza Eck in Leipzig. Speisekarte, Warenkorb und Kasse über WooCommerce; Stripe kann später als Zahlungs-Plugin ergänzt werden.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 8.0
+Text Domain: linus
+License: GPL-2.0-or-later
+*/
+/* Styles live in assets/css/main.css and assets/css/woocommerce.css */

@@ -1,0 +1,5333 @@
+{
+ "source": "Linus Pizza Menua Organised.pdf (vom Kunden, 03.12.2026)",
+ "categories": [
+  {
+   "slug": "pizza",
+   "name": "Pizza",
+   "intro": "Alle mit Käse (Edamer 40 %), Tomatensauce & Oregano. Jeder Zusatzwunsch: Junior 0,80 € · Normal 1,00 € · Groß 1,50 € · Family 2,00 € · Party 3,00 €.",
+   "items": [
+    {
+     "sku": "LP-001",
+     "number": 1,
+     "name": "Pizzabrot",
+     "description": "mit Tomaten- oder Knoblauchsauce",
+     "price": "2.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "2.50"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "3.00"
+        }
+       ]
+      },
+      {
+       "type": "choice",
+       "key": "sauce",
+       "label": "Sauce",
+       "choices": [
+        "Tomatensauce",
+        "Knoblauchsauce"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-002",
+     "number": 2,
+     "name": "Margherita",
+     "description": "Tomatensauce, Käse",
+     "price": "6.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "6.00"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "8.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "10.50"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "18.50"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "22.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-003",
+     "number": 3,
+     "name": "Funghi",
+     "description": "Champignons",
+     "price": "6.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "6.00"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "8.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "10.50"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "18.50"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "22.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-004",
+     "number": 4,
+     "name": "Salami",
+     "description": "mit Salami",
+     "price": "6.00",
+     "tags": [],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "6.00"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "8.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "10.50"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "18.50"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "22.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-005",
+     "number": 5,
+     "name": "Prosciutto",
+     "description": "Vorderschinken",
+     "price": "6.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "6.00"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "8.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "10.50"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "18.50"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "22.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-006",
+     "number": 6,
+     "name": "Roma",
+     "description": "Salami und Vorderschinken",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-007",
+     "number": 7,
+     "name": "Hawaii",
+     "description": "Vorderschinken, Ananas, Curry",
+     "price": "7.50",
+     "tags": [],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-008",
+     "number": 8,
+     "name": "Regina",
+     "description": "Vorderschinken, Champignons, Peperoni",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-009",
+     "number": 9,
+     "name": "Royal",
+     "description": "Vorderschinken, Salami, Champignons, Peperoni, Oliven",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-010",
+     "number": 10,
+     "name": "Ancona",
+     "description": "Vorderschinken, Salami, Champignons, Zwiebeln",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-011",
+     "number": 11,
+     "name": "Indische Spezialitäten",
+     "description": "Vorderschinken, Salami, Zwiebeln, Champignons, Curry, gekochte Eier, Knoblauch, indische Gewürze",
+     "price": "7.50",
+     "tags": [],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-012",
+     "number": 12,
+     "name": "Milano",
+     "description": "Vorderschinken, Salami, Speck, Jalapeños, Knoblauch, Zwiebeln, Hackfleisch",
+     "price": "7.50",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-013",
+     "number": 13,
+     "name": "Gyros",
+     "description": "Zwiebeln, Gyros, auf Wunsch mit Tzatziki (+1,00 €)",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "toggle",
+       "key": "cheese",
+       "label": "Mit Tzatziki",
+       "price": "1.00"
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-014",
+     "number": 14,
+     "name": "Mykonos",
+     "description": "Gyros, Hähnchen, Zwiebeln, Mais, Hirtenkäse, auf Wunsch mit Tzatziki (+1,00 €)",
+     "price": "7.50",
+     "tags": [],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "toggle",
+       "key": "cheese",
+       "label": "Mit Tzatziki",
+       "price": "1.00"
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-015",
+     "number": 15,
+     "name": "Vier Ecken",
+     "description": "Salami, Vorderschinken, Hähnchenfleisch, Gyros, Zwiebeln",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-016",
+     "number": 16,
+     "name": "Atlanta",
+     "description": "Hackfleisch, Hähnchenbrustfilet, Mais, Zwiebeln, Hirtenkäse",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-017",
+     "number": 17,
+     "name": "Linus Spezialitäten",
+     "description": "Hähnchenfleisch, Brokkoli, Zwiebeln, indische Gewürze",
+     "price": "7.50",
+     "tags": [],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-018",
+     "number": 18,
+     "name": "Nizza",
+     "description": "Thunfisch, Zwiebeln",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-019",
+     "number": 19,
+     "name": "Tonno",
+     "description": "Thunfisch, Zwiebeln, Knoblauch, Kapern",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-020",
+     "number": 20,
+     "name": "Frutti di Mare",
+     "description": "Meeresfrüchte, Knoblauch, Zwiebeln",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-021",
+     "number": 21,
+     "name": "Salmone",
+     "description": "Lachs, frische Tomaten, Mozzarella",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-022",
+     "number": 22,
+     "name": "Scampi",
+     "description": "Scampi, Artischocken, Zwiebeln, Oliven, Knoblauch",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-023",
+     "number": 23,
+     "name": "Tornado",
+     "description": "Salami, Thunfisch, Zwiebeln, Peperoni, Ei",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-024",
+     "number": 24,
+     "name": "Amore",
+     "description": "Vorderschinken, Mozzarella, Zwiebeln, Paprika, Oliven",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-025",
+     "number": 25,
+     "name": "4 Jahreszeiten",
+     "description": "Salami, Vorderschinken, Champignons, Paprika",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-026",
+     "number": 26,
+     "name": "Pizza vegetarisch",
+     "description": "Champignons, Zwiebeln, Paprika, auf Wunsch scharf",
+     "price": "7.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "choice",
+       "key": "spice",
+       "label": "Schärfe",
+       "choices": [
+        "normal",
+        "scharf"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-027",
+     "number": 27,
+     "name": "Ruccola Pizza",
+     "description": "frische Tomaten, Parmesan, Ruccola, Mozzarella",
+     "price": "7.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-028",
+     "number": 28,
+     "name": "Ruccola Spezial",
+     "description": "Scampi, Bacon, Ruccola, Parmesan, Tomate",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-029",
+     "number": 29,
+     "name": "Spinaci",
+     "description": "Vorderschinken, Blattspinat, Mozzarella, Ei, Tomate",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-030",
+     "number": 30,
+     "name": "Quattro Formaggi",
+     "description": "Mozzarella, Gorgonzola, Parmesankäse, Edamer",
+     "price": "7.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-031",
+     "number": 31,
+     "name": "Chicken Curry",
+     "description": "Curry-Tomatensauce, Hähnchenfleisch, Ananas",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-032",
+     "number": 32,
+     "name": "Hollandaise",
+     "description": "Hähnchenfleisch, Brokkoli, Spargel, Soße Hollandaise",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-033",
+     "number": 33,
+     "name": "Hollandaise II",
+     "description": "Vorderschinken, Zwiebeln, Hähnchenbrust, Brokkoli, Mais",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-034",
+     "number": 34,
+     "name": "Mafia",
+     "description": "Hähnchenbrust, Vorderschinken, Brokkoli, Paprika, scharf",
+     "price": "7.50",
+     "tags": [
+      "scharf"
+     ],
+     "featured": true,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-035",
+     "number": 35,
+     "name": "Barbeque",
+     "description": "Barbequesauce, Hackfleisch, Salami, Zwiebeln, Mais",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-036",
+     "number": 36,
+     "name": "Barbeque Bacon",
+     "description": "Barbequesauce, Hackfleisch, Bacon, Mais",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-037",
+     "number": 37,
+     "name": "Istanbul",
+     "description": "Halloumi, Hirtenkäse, Gyros, Zwiebeln, scharf",
+     "price": "7.50",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-038",
+     "number": 38,
+     "name": "Hot Dog",
+     "description": "Wiener Würstchen, Gewürzgurken, Röstzwiebeln, Barbequesauce, Ketchup",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-039",
+     "number": 39,
+     "name": "5 Zutaten nach Wunsch",
+     "description": "Wähle unten deine 5 Zutaten.",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "10.50"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "wahl"
+      }
+     ]
+    },
+    {
+     "sku": "LP-040",
+     "number": 40,
+     "name": "American Hot",
+     "description": "Salami, Röstzwiebeln, Jalapeños",
+     "price": "7.50",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-041",
+     "number": 41,
+     "name": "New York",
+     "description": "BBQ-Sauce, Hähnchen, Paprika, Röstzwiebeln",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-042",
+     "number": 42,
+     "name": "Vegetarisch 2",
+     "description": "Auberginen, Zucchini, Mais, Brokkoli",
+     "price": "7.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-043",
+     "number": 43,
+     "name": "Pommes Pizza",
+     "description": "Curryketchup, Pommes, Mozzarella, Curry",
+     "price": "7.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    },
+    {
+     "sku": "LP-044",
+     "number": 44,
+     "name": "Capriciosa",
+     "description": "Vorderschinken, Mozzarella, frische Tomaten, Basilikum",
+     "price": "7.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "junior",
+         "label": "Junior Ø22 cm",
+         "price": "7.50"
+        },
+        {
+         "key": "26",
+         "label": "Normal Ø26 cm",
+         "price": "9.90"
+        },
+        {
+         "key": "30",
+         "label": "Groß Ø30 cm",
+         "price": "12.99"
+        },
+        {
+         "key": "family",
+         "label": "Family 46×33 cm",
+         "price": "22.00"
+        },
+        {
+         "key": "party",
+         "label": "Party 60×40 cm",
+         "price": "27.00"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "pizza"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "calzone",
+   "name": "Calzone",
+   "intro": "Gefüllte, zusammengeklappte Pizza.",
+   "items": [
+    {
+     "sku": "LP-046",
+     "number": 46,
+     "name": "Calzone Classic",
+     "description": "Vorderschinken, Salami, Paprika, Hackfleisch",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Ø26 cm",
+         "price": "9.99"
+        },
+        {
+         "key": "30",
+         "label": "Ø30 cm",
+         "price": "12.99"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-047",
+     "number": 47,
+     "name": "Calzone Mozzarella",
+     "description": "Mozzarella, Vorderschinken, Champignons, Ei",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Ø26 cm",
+         "price": "9.99"
+        },
+        {
+         "key": "30",
+         "label": "Ø30 cm",
+         "price": "12.99"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-048",
+     "number": 48,
+     "name": "Calzone Gyros",
+     "description": "Gyros, Zwiebeln, Champignons, auf Wunsch mit Tzatziki (+1,00 €)",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Ø26 cm",
+         "price": "9.99"
+        },
+        {
+         "key": "30",
+         "label": "Ø30 cm",
+         "price": "12.99"
+        }
+       ]
+      },
+      {
+       "type": "toggle",
+       "key": "cheese",
+       "label": "Mit Tzatziki",
+       "price": "1.00"
+      }
+     ]
+    },
+    {
+     "sku": "LP-049",
+     "number": 49,
+     "name": "Calzone Vegetaria",
+     "description": "gebratene Champignons, Paprika, Brokkoli, Zwiebeln, Mais",
+     "price": "9.99",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Ø26 cm",
+         "price": "9.99"
+        },
+        {
+         "key": "30",
+         "label": "Ø30 cm",
+         "price": "12.99"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-050",
+     "number": 50,
+     "name": "Calzone Pollo",
+     "description": "Hähnchenbrustfilet, Paprika, Mais, Hackfleisch",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Ø26 cm",
+         "price": "9.99"
+        },
+        {
+         "key": "30",
+         "label": "Ø30 cm",
+         "price": "12.99"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-051",
+     "number": 51,
+     "name": "Calzone nach Wahl",
+     "description": "5 Zutaten Ihrer Wahl",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Größe",
+       "choices": [
+        {
+         "key": "26",
+         "label": "Ø26 cm",
+         "price": "9.99"
+        },
+        {
+         "key": "30",
+         "label": "Ø30 cm",
+         "price": "12.99"
+        }
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "wahl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nudeln",
+   "name": "Nudelgerichte",
+   "intro": "Auf Wunsch mit Spaghetti, Makkaroni, Tortellini oder Rigatoni. Mittagsangebot: alle Nudelgerichte (60–79) 8,50 €.",
+   "items": [
+    {
+     "sku": "LP-060",
+     "number": 60,
+     "name": "Napoli",
+     "description": "mit Tomatensoße",
+     "price": "8.90",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-061",
+     "number": 61,
+     "name": "Bolognese",
+     "description": "mit Hackfleischsoße",
+     "price": "8.90",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-062",
+     "number": 62,
+     "name": "Carbonara – original",
+     "description": "Vorderschinkenspeck, Parmesan, Ei-Sahnesoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-063",
+     "number": 63,
+     "name": "Alla Tonno",
+     "description": "Thunfisch, Zwiebeln und Tomatensoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-064",
+     "number": 64,
+     "name": "Frutti di Mare",
+     "description": "Tomaten, Meeresfrüchte und Knoblauch",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-067",
+     "number": 67,
+     "name": "Arrabiata – original",
+     "description": "Zwiebeln, Chilischote, Speck, Knoblauch, Tomatensoße, Parmesan",
+     "price": "9.50",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-068",
+     "number": 68,
+     "name": "Vegetara",
+     "description": "Brokkoli, Zucchini, Zwiebeln und Tomaten-Sahnesoße",
+     "price": "9.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-070",
+     "number": 70,
+     "name": "Alla Panna",
+     "description": "Vorderschinken, Champignons, Sahnesoße und Parmesankäse",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-071",
+     "number": 71,
+     "name": "Primavera",
+     "description": "Erbsen, Tomaten, Sahne, Tomaten-Sahnesoße und Vorderschinken",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-072",
+     "number": 72,
+     "name": "Alla Gorgonzola",
+     "description": "Vorderschinken, Gorgonzola und Sahnesoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-074",
+     "number": 74,
+     "name": "Alla Spinaci",
+     "description": "Spinat in Sahnesoße und Vorderschinken",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-075",
+     "number": 75,
+     "name": "Euro Nudel",
+     "description": "Hühnerbrust, Brokkoli und Sahnesoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-076",
+     "number": 76,
+     "name": "Alla Brokkoli",
+     "description": "Brokkoli, Erbsen, Vorderschinken und Sahnesoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-077",
+     "number": 77,
+     "name": "Formaggi",
+     "description": "Sahnesoße mit 4 verschiedenen Käsesorten",
+     "price": "9.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-078",
+     "number": 78,
+     "name": "Salmone",
+     "description": "mit Lachssahnesoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-079",
+     "number": 79,
+     "name": "Nudeln Gyros",
+     "description": "Gyrosfleisch und Soße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "pasta",
+       "label": "Nudelsorte",
+       "choices": [
+        "Spaghetti",
+        "Makkaroni",
+        "Tortellini",
+        "Rigatoni"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gnocchi",
+   "name": "Gnocchi",
+   "intro": "Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-085",
+     "number": 85,
+     "name": "Gnocchi Napoli",
+     "description": "mit Tomaten- oder Hackfleischsoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "sauce",
+       "label": "Soße",
+       "choices": [
+        "Tomatensoße",
+        "Hackfleischsoße"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-086",
+     "number": 86,
+     "name": "Gnocchi Spezial",
+     "description": "mit frischen Tomaten, Mozzarella, Basilikum, Olivenöl",
+     "price": "9.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-087",
+     "number": 87,
+     "name": "Gnocchi Carbonara",
+     "description": "mit Vorderschinken, Ei, Champignons in Sahnesoße",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-088",
+     "number": 88,
+     "name": "Gnocchi Gorgonzola",
+     "description": "mit Gorgonzolasoße",
+     "price": "9.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ueberbackenes",
+   "name": "Überbackenes",
+   "intro": "Aus dem Ofen, mit Käse überbacken.",
+   "items": [
+    {
+     "sku": "LP-097",
+     "number": 97,
+     "name": "Lasagne",
+     "description": "hausgemachter italienischer Nudelauflauf",
+     "price": "9.99",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-099",
+     "number": 99,
+     "name": "Maccheroni",
+     "description": "mit frischen Champignons, Paprika, Zwiebel, Hirtenkäse und Tomatensoße",
+     "price": "9.99",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false
+    },
+    {
+     "sku": "LP-100",
+     "number": 100,
+     "name": "Brokkoli Spezial",
+     "description": "Rigatoni auf Spinat mit Käse",
+     "price": "9.99",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false
+    },
+    {
+     "sku": "LP-102",
+     "number": 102,
+     "name": "Tortellini al Forno",
+     "description": "mit Vorderschinken, frischen Champignons, Rahmsoße, Käse",
+     "price": "9.99",
+     "tags": [],
+     "featured": false
+    }
+   ]
+  },
+  {
+   "slug": "auflaeufe",
+   "name": "Kartoffelaufläufe",
+   "intro": "Mit Käse überbacken, wahlweise mit Nudeln. Mittagsangebot: alle Aufläufe 9,00 €. Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-115",
+     "number": 115,
+     "name": "Brokkoli-Kartoffel-Auflauf",
+     "description": "Vorderschinken, Champignons, Sahnesoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-116",
+     "number": 116,
+     "name": "Auflauf Hähnchen",
+     "description": "Brokkoli, Hähnchen, Zwiebeln, Erbsen, Kartoffeln, Tomatensoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-120",
+     "number": 120,
+     "name": "Hackfleisch-Auflauf",
+     "description": "Kartoffeln, Blumenkohl, Vorderschinken, Hackfleischsoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-122",
+     "number": 122,
+     "name": "Ananas-Hähnchen-Auflauf",
+     "description": "Hähnchenbrust, Ananas, Kartoffeln, Sahnesoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-124",
+     "number": 124,
+     "name": "Indien-Topf-Broccoli",
+     "description": "Hähnchenfleisch, Blumenkohl, Champignons, Sahnesoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-126",
+     "number": 126,
+     "name": "Kartoffel-Tomaten-Mozzarella-Auflauf",
+     "description": "mit frischer Petersilie",
+     "price": "9.99",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-127",
+     "number": 127,
+     "name": "Gyros-Auflauf",
+     "description": "Paprika, Zwiebeln, Kartoffeln, Tomaten-Sahnesoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-128",
+     "number": 128,
+     "name": "Vegetarischer Auflauf",
+     "description": "Brokkoli, Spinat, Möhren, Sahnesoße",
+     "price": "9.99",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-129",
+     "number": 129,
+     "name": "Kartoffel-Auflauf Spargel",
+     "description": "Spargel, Hähnchenbrust, Brokkoli, Hollandaisesoße",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "base",
+       "label": "Basis",
+       "choices": [
+        "mit Kartoffeln",
+        "mit Nudeln"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "salate",
+   "name": "Salate",
+   "intro": "Alle mit hausgemachtem Joghurtdressing (auf Wunsch Balsamico- oder Frenchdressing). Mittagsangebot: alle großen Salate 6,99 €. Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-137",
+     "number": 137,
+     "name": "Insalata Curioli",
+     "description": "Gurken- und Tomatensalat",
+     "price": "7.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-138",
+     "number": 138,
+     "name": "Gemischter Salat",
+     "description": "Eisbergsalat, Tomaten, Gurken, Zwiebeln, frische Paprika, Mais und Möhren",
+     "price": "7.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-140",
+     "number": 140,
+     "name": "Nizza",
+     "description": "großer gemischter Salat mit Thunfisch, Krabben und Ei",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-141",
+     "number": 141,
+     "name": "Griechischer Salat",
+     "description": "gemischter Salat mit Hirtenkäse, Käse, Oliven und Peperoni",
+     "price": "8.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-142",
+     "number": 142,
+     "name": "Amerikanischer Salat",
+     "description": "gemischter Salat mit Pute, Vorderschinken, Käse, Ei und Oliven",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-143",
+     "number": 143,
+     "name": "Salat Hawaii",
+     "description": "großer gemischter Salat mit Vorderschinken, Ananas, Käse und Ei",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-145",
+     "number": 145,
+     "name": "Chefsalat",
+     "description": "großer gemischter Salat mit Vorderschinken, Mais, Käse und Ei",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-147",
+     "number": 147,
+     "name": "Chicken Salat",
+     "description": "gebratene Hähnchenbrust mit Zwiebeln, Paprika, Mozzarella, Mais und Ei",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-148",
+     "number": 148,
+     "name": "Salat Rot-Weiß",
+     "description": "Tomaten, Mozzarella, Basilikum",
+     "price": "8.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "dressing",
+       "label": "Dressing",
+       "choices": [
+        "Joghurtdressing",
+        "Balsamico",
+        "Frenchdressing"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fisch",
+   "name": "Fisch",
+   "intro": "",
+   "items": [
+    {
+     "sku": "LP-156",
+     "number": 156,
+     "name": "Backfisch",
+     "description": "mit Pommes und Salat",
+     "price": "10.99",
+     "tags": [],
+     "featured": false
+    }
+   ]
+  },
+  {
+   "slug": "schnitzel",
+   "name": "Schnitzel-Spezialitäten",
+   "intro": "Alle mit Pommes, Nudeln oder Reis und Salat. Auf Wunsch Hähnchenschnitzel +1,00 €, Kroketten oder Bratkartoffeln +1,00 €. Mittagsangebot: alle Schnitzel 10,99 €.",
+   "items": [
+    {
+     "sku": "LP-160",
+     "number": 160,
+     "name": "Schnitzel Champignon",
+     "description": "Champignons und Zwiebeln in Weißweinsoße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-163",
+     "number": 163,
+     "name": "Schnitzel „Wiener Art“",
+     "description": "",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-164",
+     "number": 164,
+     "name": "Jäger-Schnitzel",
+     "description": "mit Jäger- oder Rahmsoße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-165",
+     "number": 165,
+     "name": "Zigeuner-Schnitzel",
+     "description": "mit Zigeunersoße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-166",
+     "number": 166,
+     "name": "Zwiebel-Champignon-Schnitzel",
+     "description": "gebratene Zwiebeln und frische Champignons",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-167",
+     "number": 167,
+     "name": "Holsteiner-Schnitzel",
+     "description": "mit Spiegelei, Pommes und Salat",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-168",
+     "number": 168,
+     "name": "Spargel-Schnitzel",
+     "description": "mit Spargel und Soße Hollandaise",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-169",
+     "number": 169,
+     "name": "Hawaii-Schnitzel",
+     "description": "mit Ananas und Käse überbacken",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-170",
+     "number": 170,
+     "name": "Schlemmer-Schnitzel",
+     "description": "mit frischen Champignonköpfen und Sauce Béarnaise",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-171",
+     "number": 171,
+     "name": "Brokkoli-Schnitzel",
+     "description": "mit Brokkoli und Sauce Béarnaise",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-172",
+     "number": 172,
+     "name": "Bolognese-Schnitzel",
+     "description": "mit Bolognesesoße, Vorderschinken und Käse überbacken",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-173",
+     "number": 173,
+     "name": "Schnitzel Blumenkohl",
+     "description": "mit Blumenkohl und Sauce Hollandaise",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-174",
+     "number": 174,
+     "name": "Schnitzel-Spezial",
+     "description": "mit Hirtenkäse überbacken in Tomaten-Sahnesoße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-175",
+     "number": 175,
+     "name": "Schnitzel Mozzarella",
+     "description": "mit Mozzarella, frischen Tomaten und Käse überbacken",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-180",
+     "number": 180,
+     "name": "Gorgonzola-Schnitzel",
+     "description": "mit Gorgonzolasahnesoße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    },
+    {
+     "sku": "LP-182",
+     "number": 182,
+     "name": "Cordon Bleu",
+     "description": "",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Nudeln",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "schnitzel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fleisch",
+   "name": "Fleischgerichte",
+   "intro": "Alle mit Pommes, Kroketten oder Reis und Salat. Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-185",
+     "number": 185,
+     "name": "Scaloppine al Spinaci",
+     "description": "3 kleine Steaks mit Spinat und Käse überbacken",
+     "price": "13.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Kroketten",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-188",
+     "number": 188,
+     "name": "Scaloppine Gorgonzola",
+     "description": "3 kleine Steaks mit Käse überbacken",
+     "price": "13.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Kroketten",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-189",
+     "number": 189,
+     "name": "Scaloppine al Funghi",
+     "description": "3 Medaillons mit Champignons in Sahnesoße",
+     "price": "13.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Pommes",
+        "Kroketten",
+        "Reis"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "griechisch",
+   "name": "Griechische Spezialitäten",
+   "intro": "Mit Pommes, Nudeln oder Reis und Salat. Auf Wunsch Kroketten oder Bratkartoffeln +1,00 €. Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-205",
+     "number": 205,
+     "name": "Gyros Hawaii",
+     "description": "Gyros mit Ananas, Sahnesauce und Käse überbacken, mit Pommes und Tzatziki",
+     "price": "13.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "griechisch"
+      }
+     ]
+    },
+    {
+     "sku": "LP-206",
+     "number": 206,
+     "name": "Gyros aus dem Backofen",
+     "description": "mit Käse überbacken und Pommes, Tzatziki und Tomatensoße",
+     "price": "13.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "griechisch"
+      }
+     ]
+    },
+    {
+     "sku": "LP-207",
+     "number": 207,
+     "name": "Gyros Spezial",
+     "description": "frische Champignons, Zwiebeln, Tomaten, Sahnesoße, Tzatziki und Pommes",
+     "price": "13.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "griechisch"
+      }
+     ]
+    },
+    {
+     "sku": "LP-208",
+     "number": 208,
+     "name": "Gyros Teller",
+     "description": "mit Tzatziki und Pommes",
+     "price": "13.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "griechisch"
+      }
+     ]
+    },
+    {
+     "sku": "LP-209",
+     "number": 209,
+     "name": "Gyros Zucchini",
+     "description": "Gyros mit Paprika, Zucchini, Tomatensahnesauce und Käse überbacken, dazu Pommes",
+     "price": "13.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "griechisch"
+      }
+     ]
+    },
+    {
+     "sku": "LP-210",
+     "number": 210,
+     "name": "Halloumi-Teller",
+     "description": "mit Hähnchen, Halloumi, Pommes und Tzatziki",
+     "price": "13.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "griechisch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "indisch",
+   "name": "Indische Hauptgerichte",
+   "intro": "Alle mit Salatbeilage und wahlweise mit Reis oder indischem Fladenbrot. Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-239",
+     "number": 239,
+     "name": "Maghani Murgh",
+     "description": "Hähnchen mit frischen Tomaten in Joghurt-Sahnesoße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-240",
+     "number": 240,
+     "name": "Chicken Curry",
+     "description": "Hähnchen in Soße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-241",
+     "number": 241,
+     "name": "Murgh Palak",
+     "description": "Hähnchenbrust in Spinat gekocht",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-247",
+     "number": 247,
+     "name": "Chicken Tikka",
+     "description": "Hähnchenfleisch pikant im Ofen geröstet, scharf",
+     "price": "12.99",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-248",
+     "number": 248,
+     "name": "Chicken Vindaloo",
+     "description": "Hähnchenfleisch in scharfer Currysoße, Kartoffeln",
+     "price": "12.99",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-249",
+     "number": 249,
+     "name": "Chicken Chilli",
+     "description": "mit Paprika und Tomaten in scharfer Soße",
+     "price": "12.99",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-252",
+     "number": 252,
+     "name": "Murgh Handi Biryani",
+     "description": "Reispfanne mit Hähnchenbrust",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-253",
+     "number": 253,
+     "name": "Chicken Kashmeri",
+     "description": "mit Hähnchenfleisch, Apfel und Ananas-Curry-Soße",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-254",
+     "number": 254,
+     "name": "Chicken Madras",
+     "description": "mit Hähnchen in scharfer Currysoße, mit Tomaten und Zitrone",
+     "price": "12.99",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-257",
+     "number": 257,
+     "name": "Chicken Korma",
+     "description": "Curry mit Mandeln, Kokosnuss, Kardamom, mit Sahne verfeinert",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-258",
+     "number": 258,
+     "name": "Chicken Masala",
+     "description": "Curry mit Tomaten, Koriander, gekochtem Ei und verschiedenen Gewürzen",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-266",
+     "number": 266,
+     "name": "Mango Chicken Curry",
+     "description": "Hähnchenfleisch mit Mango, Currysoße und indischen Gewürzen",
+     "price": "12.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "indisch-vegetarisch",
+   "name": "Indisch vegetarisch",
+   "intro": "Alle mit Salatbeilage und wahlweise mit Reis oder indischem Fladenbrot. Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-243",
+     "number": 243,
+     "name": "Rajmah Curry",
+     "description": "Kidneybohnen mit Currysoße und indischen Gewürzen",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-244",
+     "number": 244,
+     "name": "Mushroom Curry",
+     "description": "Champignons mit indischen Gewürzen",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-245",
+     "number": 245,
+     "name": "Alu Gobi",
+     "description": "Blumenkohl mit Kartoffeln in Currysoße",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-246",
+     "number": 246,
+     "name": "Bhrta",
+     "description": "Auberginen gegrillt mit Zwiebeln und Tomaten nach indischer Art",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-250",
+     "number": 250,
+     "name": "Palak Panir",
+     "description": "Spinat mit hausgemachtem Käse nach indischer Art, in Currysoße",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-251",
+     "number": 251,
+     "name": "Matar Panir",
+     "description": "Erbsen mit hausgemachtem Käse in Currysoße",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-430",
+     "number": 430,
+     "name": "Egg Curry",
+     "description": "gekochte Eier (3 Stück) nach indischer Art",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-432",
+     "number": 432,
+     "name": "Mix Vegetable",
+     "description": "nach indischer Art",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-263",
+     "number": 263,
+     "name": "Chana Masala",
+     "description": "Kichererbsen in würziger Currysoße",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-264",
+     "number": 264,
+     "name": "Dal Makhani",
+     "description": "verschiedene indische Linsen, Zwiebel, Ingwer, Tomaten und Currysoße",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-267",
+     "number": 267,
+     "name": "Paneer Korma",
+     "description": "hausgemachter Käse mit Curry-Sahnesoße, Mandeln und Kokosnuss",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    },
+    {
+     "sku": "LP-268",
+     "number": 268,
+     "name": "Chilli Paneer",
+     "description": "hausgemachter Käse mit frischen Paprika, Tomatensauce und scharfen Gewürzen",
+     "price": "12.00",
+     "tags": [
+      "vegetarisch",
+      "scharf"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "side",
+       "label": "Beilage",
+       "choices": [
+        "Reis",
+        "Indisches Fladenbrot"
+       ]
+      },
+      {
+       "type": "addons",
+       "group": "extra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "american",
+   "name": "American Food",
+   "intro": "",
+   "items": [
+    {
+     "sku": "LP-276",
+     "number": 276,
+     "name": "Hamburger",
+     "description": "",
+     "price": "5.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-277",
+     "number": 277,
+     "name": "Cheeseburger",
+     "description": "",
+     "price": "6.90",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-278",
+     "number": 278,
+     "name": "Big Burger",
+     "description": "auf Wunsch mit Käse (+1,00 €)",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "toggle",
+       "key": "cheese",
+       "label": "Mit Käse",
+       "price": "1.00"
+      }
+     ]
+    },
+    {
+     "sku": "LP-278a",
+     "number": "278a",
+     "name": "Big Burger XXL",
+     "description": "mit Pommes",
+     "price": "9.90",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-290",
+     "number": 290,
+     "name": "Crunchy Chickenburger",
+     "description": "mit crunchy Chicken, Tomaten, Salat, Zwiebeln und Remouladensauce",
+     "price": "6.99",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-291",
+     "number": 291,
+     "name": "Barbeque Bacon Burger",
+     "description": "mit BBQ-Sauce, Gewürzgurken, Tomaten, Salat und Käse",
+     "price": "7.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-292",
+     "number": 292,
+     "name": "Hot Burger",
+     "description": "mit Jalapeños, Gurken, Tomaten, Salat, Zwiebeln und Käse",
+     "price": "7.50",
+     "tags": [
+      "scharf"
+     ],
+     "featured": false
+    },
+    {
+     "sku": "LP-279",
+     "number": 279,
+     "name": "Pommes oder Kroketten",
+     "description": "10 Stk., mit Mayo und Ketchup",
+     "price": "4.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Pommes",
+        "Kroketten"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-280",
+     "number": 280,
+     "name": "Chicken Nuggets",
+     "description": "mit Pommes",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Menge",
+       "choices": [
+        {
+         "key": "10",
+         "label": "10 Stk.",
+         "price": "8.50"
+        },
+        {
+         "key": "15",
+         "label": "15 Stk.",
+         "price": "12.50"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-281",
+     "number": 281,
+     "name": "Soße extra",
+     "description": "Mayonnaise, Ketchup oder Asiasoße",
+     "price": "1.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "sauce",
+       "label": "Soße",
+       "choices": [
+        "Mayonnaise",
+        "Ketchup",
+        "Asiasoße"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-282",
+     "number": 282,
+     "name": "Currywurst",
+     "description": "mit Pommes Frites",
+     "price": "7.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-285",
+     "number": 285,
+     "name": "Chicken Wings",
+     "description": "mit Pommes und Asiasoße",
+     "price": "8.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Menge",
+       "choices": [
+        {
+         "key": "6",
+         "label": "6 Stk.",
+         "price": "8.50"
+        },
+        {
+         "key": "12",
+         "label": "12 Stk.",
+         "price": "13.00"
+        }
+       ]
+      },
+      {
+       "type": "choice",
+       "key": "spice",
+       "label": "Schärfe",
+       "choices": [
+        "normal",
+        "scharf"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-287",
+     "number": 287,
+     "name": "Country Potatoes",
+     "description": "mit Tzatziki",
+     "price": "4.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false
+    },
+    {
+     "sku": "LP-288",
+     "number": 288,
+     "name": "Mix",
+     "description": "5 Chicken Wings, 5 Chicken Nuggets, 5 Kroketten mit Asiasoße",
+     "price": "9.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-289",
+     "number": 289,
+     "name": "Tzatziki oder Joghurt",
+     "description": "",
+     "price": "1.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Menge",
+       "choices": [
+        {
+         "key": "125",
+         "label": "125 g",
+         "price": "1.00"
+        },
+        {
+         "key": "200",
+         "label": "200 g",
+         "price": "2.00"
+        }
+       ]
+      },
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Tzatziki",
+        "Joghurt"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fladenbrot",
+   "name": "Fladenbrot (gerollt)",
+   "intro": "Alle mit Salat, Tomaten, Gurken und Joghurtdressing.",
+   "items": [
+    {
+     "sku": "LP-300",
+     "number": 300,
+     "name": "Fladenbrot Hawaii",
+     "description": "mit Vorderschinken und Ananas",
+     "price": "7.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-301",
+     "number": 301,
+     "name": "Fladenbrot Halloumi",
+     "description": "mit Halloumi",
+     "price": "7.00",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false
+    },
+    {
+     "sku": "LP-303",
+     "number": 303,
+     "name": "Fladenbrot Hähnchen",
+     "description": "mit Hähnchenbrust und Champignons",
+     "price": "7.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-304",
+     "number": 304,
+     "name": "Gerolltes Fladenbrot Gyros",
+     "description": "mit Gyros, Hirtenkäse, Zwiebeln, Tzatziki",
+     "price": "7.00",
+     "tags": [],
+     "featured": false
+    }
+   ]
+  },
+  {
+   "slug": "pizzabroetchen",
+   "name": "Gefüllte Pizzabrötchen",
+   "intro": "10 Stück. Mit Joghurtdip oder Tzatziki +1,00 €, Extra Zutat +1,00 €.",
+   "items": [
+    {
+     "sku": "LP-315",
+     "number": 315,
+     "name": "Pizzabrötchen Salami",
+     "description": "10 Stk. mit Käse und Salami",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "broetchen"
+      }
+     ]
+    },
+    {
+     "sku": "LP-316",
+     "number": 316,
+     "name": "Pizzabrötchen Prosciutto",
+     "description": "10 Stk. mit Käse und Vorderschinken",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "broetchen"
+      }
+     ]
+    },
+    {
+     "sku": "LP-317",
+     "number": 317,
+     "name": "Pizzabrötchen Hawaii",
+     "description": "10 Stk. mit Käse, Vorderschinken und Ananas",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "broetchen"
+      }
+     ]
+    },
+    {
+     "sku": "LP-318",
+     "number": 318,
+     "name": "Pizzabrötchen Tonno",
+     "description": "10 Stk. mit Käse, Thunfisch und Zwiebeln",
+     "price": "9.99",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "broetchen"
+      }
+     ]
+    },
+    {
+     "sku": "LP-319",
+     "number": 319,
+     "name": "Pizzabrötchen Italia",
+     "description": "10 Stk. mit Käse, Mozzarella und Tomaten",
+     "price": "9.99",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "addons",
+       "group": "broetchen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "omelette",
+   "name": "Omelette",
+   "intro": "",
+   "items": [
+    {
+     "sku": "LP-325",
+     "number": 325,
+     "name": "Bauernfrühstück",
+     "description": "Kartoffeln, Speck, Zwiebeln und saure Gurken",
+     "price": "9.99",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-326",
+     "number": 326,
+     "name": "Euro Omelette",
+     "description": "Tomaten, Vorderschinken und Hirtenkäse",
+     "price": "9.99",
+     "tags": [],
+     "featured": false
+    }
+   ]
+  },
+  {
+   "slug": "kinderbox",
+   "name": "Linus Kinderbox",
+   "intro": "Die Box für coole Kids: dazu Pommes, 1 Lolly, 1 Spielzeug, 1 Getränk.",
+   "items": [
+    {
+     "sku": "LP-504",
+     "number": 504,
+     "name": "Kinderbox für Mädchen",
+     "description": "mit Pommes, 1 Lolly, 1 Spielzeug, 1 Getränk",
+     "price": "7.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Menü",
+       "choices": [
+        {
+         "key": "nuggets",
+         "label": "5 Chicken Nuggets",
+         "price": "7.00"
+        },
+        {
+         "key": "burger",
+         "label": "Hamburger",
+         "price": "7.99"
+        },
+        {
+         "key": "margherita",
+         "label": "Pizza Margherita",
+         "price": "9.00"
+        },
+        {
+         "key": "salami",
+         "label": "Pizza Salami",
+         "price": "9.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-505",
+     "number": 505,
+     "name": "Kinderbox für Jungen",
+     "description": "mit Pommes, 1 Lolly, 1 Spielzeug, 1 Getränk",
+     "price": "7.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Menü",
+       "choices": [
+        {
+         "key": "nuggets",
+         "label": "5 Chicken Nuggets",
+         "price": "7.00"
+        },
+        {
+         "key": "burger",
+         "label": "Hamburger",
+         "price": "7.99"
+        },
+        {
+         "key": "margherita",
+         "label": "Pizza Margherita",
+         "price": "9.00"
+        },
+        {
+         "key": "salami",
+         "label": "Pizza Salami",
+         "price": "9.00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "desserts",
+   "name": "Desserts",
+   "intro": "Weitere Sorten auf Anfrage.",
+   "items": [
+    {
+     "sku": "LP-359",
+     "number": 359,
+     "name": "Ben & Jerry's 100 ml",
+     "description": "",
+     "price": "4.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "flavour",
+       "label": "Sorte",
+       "choices": [
+        "Cookie Dough",
+        "Strawberry Cheesecake"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-360",
+     "number": 360,
+     "name": "Ben & Jerry's 500 ml",
+     "description": "",
+     "price": "8.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "flavour",
+       "label": "Sorte",
+       "choices": [
+        "Half Baked",
+        "Cookie Dough",
+        "Chocolate Fudge Brownie"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-354",
+     "number": 354,
+     "name": "Tiramisu",
+     "description": "100 ml",
+     "price": "4.50",
+     "tags": [
+      "vegetarisch"
+     ],
+     "featured": false
+    }
+   ]
+  },
+  {
+   "slug": "getraenke",
+   "name": "Getränke",
+   "intro": "",
+   "items": [
+    {
+     "sku": "LP-394",
+     "number": 394,
+     "name": "Mineralwasser",
+     "description": "1,0 l",
+     "price": "2.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-395",
+     "number": 395,
+     "name": "Saft",
+     "description": "1,0 l",
+     "price": "3.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Orangensaft",
+        "Apfelsaft",
+        "Multivitaminsaft"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-396",
+     "number": 396,
+     "name": "Cola, Fanta, Sprite",
+     "description": "1,0 l",
+     "price": "3.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Cola",
+        "Fanta",
+        "Sprite"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-397",
+     "number": 397,
+     "name": "Exotische Säfte",
+     "description": "1,0 l",
+     "price": "3.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Lycheesaft",
+        "Guavensaft",
+        "Mangosaft"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-398",
+     "number": 398,
+     "name": "Mango Lassi",
+     "description": "0,4 l",
+     "price": "4.50",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-399",
+     "number": 399,
+     "name": "Red Bull",
+     "description": "0,25 l",
+     "price": "3.50",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-401",
+     "number": 401,
+     "name": "Club Mate",
+     "description": "0,5 l",
+     "price": "3.00",
+     "tags": [],
+     "featured": false
+    }
+   ]
+  },
+  {
+   "slug": "alkohol",
+   "name": "Bier, Wein & Spirituosen",
+   "intro": "Abgabe von Alkohol nur an Personen ab 18 Jahren. Weitere Getränke auf Anfrage.",
+   "items": [
+    {
+     "sku": "LP-368",
+     "number": 368,
+     "name": "Bier 0,5 l",
+     "description": "",
+     "price": "2.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Sorte",
+       "choices": [
+        {
+         "key": "urkrostitzer",
+         "label": "Urkrostitzer 4,9 %",
+         "price": "2.50"
+        },
+        {
+         "key": "radeberger",
+         "label": "Radeberger 4,8 %",
+         "price": "2.50"
+        },
+        {
+         "key": "becks",
+         "label": "Becks 4,9 %",
+         "price": "2.50"
+        },
+        {
+         "key": "hasseroeder",
+         "label": "Hasseröder 4,9 %",
+         "price": "2.50"
+        },
+        {
+         "key": "alkoholfrei",
+         "label": "Alkoholfreies Bier",
+         "price": "2.50"
+        },
+        {
+         "key": "mixery",
+         "label": "Mixery",
+         "price": "2.50"
+        },
+        {
+         "key": "radler",
+         "label": "Radler 2,7 %",
+         "price": "2.50"
+        },
+        {
+         "key": "sternburg",
+         "label": "Sternburg 5,2 %",
+         "price": "1.90"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-370",
+     "number": 370,
+     "name": "Kiste Bier",
+     "description": "20 Flaschen, zzgl. 3 € Pfand",
+     "price": "29.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-380",
+     "number": 380,
+     "name": "Sekt Rotkäppchen",
+     "description": "11 %, 0,75 l",
+     "price": "10.50",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-400",
+     "number": 400,
+     "name": "Rotwein",
+     "description": "Lambrusco 11 % (lieblich) oder Merlot 12 % (trocken)",
+     "price": "9.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "size",
+       "key": "size",
+       "label": "Flasche",
+       "choices": [
+        {
+         "key": "lambrusco075",
+         "label": "Lambrusco 0,75 l",
+         "price": "9.00"
+        },
+        {
+         "key": "merlot075",
+         "label": "Merlot 0,75 l",
+         "price": "9.00"
+        },
+        {
+         "key": "lambrusco15",
+         "label": "Lambrusco 1,5 l",
+         "price": "13.50"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-385",
+     "number": 385,
+     "name": "Weißwein",
+     "description": "0,75 l, trocken",
+     "price": "9.00",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Pinot Grigio 11 %",
+        "Chardonnay 11 %"
+       ]
+      }
+     ]
+    },
+    {
+     "sku": "LP-386",
+     "number": 386,
+     "name": "Goldkrone",
+     "description": "0,7 l",
+     "price": "13.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-387",
+     "number": 387,
+     "name": "Wodka",
+     "description": "0,7 l",
+     "price": "15.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-388",
+     "number": 388,
+     "name": "Whisky",
+     "description": "0,7 l",
+     "price": "20.00",
+     "tags": [],
+     "featured": false
+    },
+    {
+     "sku": "LP-389",
+     "number": 389,
+     "name": "Likör",
+     "description": "18 % Vol., 0,7 l",
+     "price": "9.50",
+     "tags": [],
+     "featured": false,
+     "options": [
+      {
+       "type": "choice",
+       "key": "kind",
+       "label": "Sorte",
+       "choices": [
+        "Pfefferminzlikör",
+        "Saure Kirsche"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

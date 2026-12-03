@@ -1,0 +1,27 @@
+# Design reference images (not part of the site)
+*.webp
+/fcfa708ee7ecc821a86cd73184b59561.jpg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+
+# Rendered HTML snapshots from local Playground
+_snapshots/
+
+# Source menu PDF (79 MB, too large for git)
+/Linus Pizza Menua Organised.pdf
+
+# Secrets / config
+.env*
+wp-config.php
+
+# Logs
+*.log
+
+# WordPress Playground runtime data
+.playground/
+/wordpress/
