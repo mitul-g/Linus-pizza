@@ -2270,3 +2270,9 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; }
 	.lp-hero__sparkle, .lp-hero__scroll svg, .header.is-scrolled .orders-link, .header.is-scrolled .header__cta { animation: none; }
 	.header__inner, .header .logo__img { transition: none; }
 }
+
+/* Scrolled pill sits 30px below the top of the window. */
+.header { transition: top 420ms var(--ease-out); }
+.header.is-scrolled { top: 30px; }
+.scroll-progress { position: fixed; }
+@media (prefers-reduced-motion: reduce) { .header { transition: none; } }
